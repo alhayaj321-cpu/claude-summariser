@@ -1,0 +1,7 @@
+# Virtual environment
+venv/
+.venv/
+temp/
+__pycache__/
+# Environment variables containing sensitive keys
+.env
